@@ -1,0 +1,10 @@
+cuaderno 
+lapiz 
+boligrafo
+goma
+sacapuntas
+reglas 
+colores
+pegamento
+tijeras
+correctores

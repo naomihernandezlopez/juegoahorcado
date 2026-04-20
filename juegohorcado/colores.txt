@@ -1,0 +1,10 @@
+azul
+amarillo
+rojo
+blanco
+cafe
+negro
+gris
+verde
+rosa
+morado

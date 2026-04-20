@@ -1,0 +1,10 @@
+base
+labial
+enchinador
+rimel
+esponja
+brocha
+rubor
+fijador
+bronceador
+sombras
